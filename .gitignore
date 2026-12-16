@@ -1,0 +1,17 @@
+# Secrets: signing keystore and passwords
+local.properties
+*.jks
+*.keystore
+keystore/
+
+# Build output
+build/
+app/build/
+.gradle/
+.kotlin/
+*.apk
+*.aab
+
+.idea/
+*.iml
+.DS_Store
